@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 Help and common questions
+    url: https://github.com/lowgravityday/bullseye-club-support#readme
+    about: How to play, undo a dart, save a game and more.
+  - name: 🔒 Privacy policy
+    url: https://lowgravityday.github.io/bullseye-club/privacy.html
+    about: What the app stores (only on your device) and how to erase it.

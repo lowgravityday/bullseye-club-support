@@ -1,0 +1,72 @@
+name: 🐞 Report a bug
+description: Something in The Bullseye Club isn't working right.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Issues are public, so please leave out anything personal.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Tell us what went wrong. A screenshot helps a lot.
+      placeholder: "After a bust in 501, the score went back to the wrong number."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      description: The steps you took, one per line.
+      placeholder: |
+        1. Started a 501 game, double out, with 2 players
+        2. Threw T20, T20, S1 while on 121
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: false
+  - type: dropdown
+    id: game
+    attributes:
+      label: Which game?
+      options:
+        - "301"
+        - "501"
+        - Cricket
+        - Cut-throat cricket
+        - Not during a game (setup, leaderboard, settings)
+    validations:
+      required: true
+  - type: dropdown
+    id: how
+    attributes:
+      label: How do you use the app?
+      options:
+        - App Store app
+        - Added to the Home Screen from Safari
+        - In a web browser
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and iOS version
+      description: Settings → General → About shows both.
+      placeholder: "iPhone 15, iOS 26.1"
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown at the bottom of Settings (the gear on the home screen).
+      placeholder: "1.0"
+    validations:
+      required: false
