@@ -21,8 +21,8 @@ Please don't include personal information in a report: issues are public.
 1. Pick a game: **301**, **501** or **Cricket**. Tap **ⓘ How to play** for the rules.
 2. Add up to four players, or tap a name under **Regulars**.
 3. Tap **Rack ’em up**.
-4. For each dart, tap **Single**, **Double** or **Triple**, then the number.
-   Use **25**, **Bull** or **Miss** as needed.
+4. For each dart, tap **Single**, **Double** or **Triple**, then the number or **Bull**.
+   A single bull scores 25 and a double bull 50. Tap **Miss** for a miss.
 
 ## Common questions
 
